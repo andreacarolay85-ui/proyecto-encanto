@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+  <title>ENCANTO</title>
+  <!-- Enlazamos el archivo de estilos -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Bienvenidos a ENCANTO</h1>
+    <nav><nav class="navbar">
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul class="menu" id="menu">
+      <ul>
+        <img src="encanto.jpeg"></img>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Sobre nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="https://andreacarolay85-ui.github.io/file-C-xampp-htdocs-proyectoweb_encanto-index.html/">Noticias</a></li>
+
+      </ul>
+    </nav>
+    <main>
+    <section id="sobre nosotros">
+      <h2>Sobre nosotros</h2>
+      <p>Hola, somos ENCANTO y somos una empresa que vende Productos sostenibles y amigables con el medio ambiente.</p>
+    </section>
+
+    <section id="Productos">
+      <h2>proyectos</h2>
+      <p>Aquí les enseñaremos como es la diversidad de nuestros Productos</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Si quieres comunicarte con nosotros puedes escribirnos a <a href="mailto:correo@ejemplo.com">encanto372@gmail.com</a>.</p>
+    </section>
+  </main>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿Qué es ENCANTO?</h2>
+      <p>ENCANTO es una empresa de detalles personalizados sostenibles.</p>
+    </section>
+
+    <section>
+      <h2>¿Cual es nuestro objetivo general?</h2>
+      <p>Nuestro objetivo general es expandirnos al nivel nacional.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ENCANTO </p>
+  </footer>
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
